@@ -45,3 +45,10 @@ mv multiservice-guidelines /path/to/agent/skill_dir
 ## then use your ai agent load it
 
 ```
+### Prompt example 
+``` bash
+Use this skill to help me decouple the ZeroMQServer_lastvit.py script located in the directory. The service for this script runs on port 8082. Follow the rules of the skill to step-by-step decouple lastvit.py and place the components into their corresponding folders under the mindbridge directory. Use 'Lastvit' as the naming keyword.
+
+CN: Use this skill，帮我解耦当前目录下的 ZeroMQServer_lastvit.py 脚本。该脚本的服务运行在 8082 端口。请按照技能规则，一步步解耦 lastvit.py 并放入 mindbridge 目录下对应的文件夹中，命名统一以 Lastvit 为词根。
+
+```
