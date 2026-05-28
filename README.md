@@ -38,9 +38,9 @@ Guides you through converting a legacy ZMQ/TCP socket server into a clean FastAP
 
 ``` bash
 
-git clone https://github.com/Xldln/multiservice-guidelines-skill.git
+git clone https://github.com/Xldln/multiservice-guidelines.git
 
-mv multiservice-guidelines-skill /path/to/agent/skill_dir
+mv multiservice-guidelines /path/to/agent/skill_dir
 
 ## then use your ai agent load it
 
