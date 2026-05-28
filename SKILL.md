@@ -235,6 +235,9 @@ async def predict_file(file: UploadFile = File(...), ...):
 
 ## Step 6 — Create the FastAPI Application Entry Point
 
+At first, ask user the service port which the new FastAPI service should listen on, and then filling the port into the code template below.
+
+
 Create the main service file (e.g., `service_*.py`) that wires everything together:
 
 ```python
